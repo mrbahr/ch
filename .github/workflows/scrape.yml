@@ -13,14 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.9'
+          python-version: '3.12'
 
       - name: Install Dependencies
         run: pip install requests beautifulsoup4
@@ -32,13 +32,11 @@ jobs:
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
-          
-          
+
           git fetch origin main
-          
-        
+
           git reset --soft FETCH_HEAD
-          
+
           git add chgede.json
           git commit -m "Update TV Guide Data" || exit 0
           git push origin main

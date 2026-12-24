@@ -4,14 +4,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1145_2.png",
         "programs": [
             {
-                "name": "برنامج 90 دقيقة",
-                "time": "01:00 PM - 03:00 PM",
+                "name": "فيلم",
+                "time": "05:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج ستاد المحور",
-                "time": "03:00 PM - 05:00 PM",
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج جلسة علنية",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -22,20 +28,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1269_2.png",
         "programs": [
             {
-                "name": "نشرة الاخبار",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -46,22 +52,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1128_2.png",
         "programs": [
             {
-                "name": "Role Models",
-                "time": "01:00 PM - 02:30 PM",
-                "type": "فيلم (2008)",
-                "link": "https://elcinema.com/work/2012547/"
-            },
-            {
-                "name": "Hollywood Buzz",
-                "time": "02:30 PM - 03:00 PM",
-                "type": "برنامج (1998)",
-                "link": "https://elcinema.com/work/2050963/"
-            },
-            {
-                "name": "Get Hard",
-                "time": "03:00 PM - 04:30 PM",
+                "name": "Entourage",
+                "time": "05:00 PM - 06:30 PM",
                 "type": "فيلم (2015)",
-                "link": "https://elcinema.com/work/2034734/"
+                "link": "https://elcinema.com/work/2035371/"
+            },
+            {
+                "name": "Films & Stars",
+                "time": "06:30 PM - 07:00 PM",
+                "type": "برنامج (2008)",
+                "link": "https://elcinema.com/work/2033846/"
+            },
+            {
+                "name": "Robin Hood",
+                "time": "07:00 PM - 09:00 PM",
+                "type": "فيلم (2018)",
+                "link": "https://elcinema.com/work/2048088/"
             }
         ]
     },
@@ -70,20 +76,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1226_2.png",
         "programs": [
             {
-                "name": "برنامج حقائق وأسرار",
-                "time": "01:00 PM - 02:30 PM",
-                "type": "",
-                "link": ""
+                "name": "حضرة المتهم أبي",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2006)",
+                "link": "https://elcinema.com/work/1010313/"
             },
             {
-                "name": "برنامج نظرة",
-                "time": "02:30 PM - 03:30 PM",
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "03:30 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -94,22 +100,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1136_2.png",
         "programs": [
             {
-                "name": "Kuzey Yildizi",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2019)",
-                "link": "https://elcinema.com/work/2073225/"
-            },
-            {
-                "name": "Sleepy Hollow S3",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2015)",
-                "link": "https://elcinema.com/work/2104067/"
-            },
-            {
-                "name": "برنامج مساء أبو ظبي",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "برنامج",
+                "time": "06:00 PM - 07:30 PM",
                 "type": "",
                 "link": ""
+            },
+            {
+                "name": "فهد البطل",
+                "time": "07:30 PM - 08:30 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2088310/"
             }
         ]
     },
@@ -118,32 +118,38 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1317_2.png",
         "programs": [
             {
-                "name": "برنامج مسار/اما بعد",
-                "time": "02:00 PM - 02:30 PM",
+                "name": "برنامج قهوة الصباح",
+                "time": "06:00 PM - 06:50 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "بقايا زمان",
-                "time": "02:30 PM - 03:00 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/1480327/"
+                "name": "اليتيم",
+                "time": "06:50 PM - 07:30 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097147/"
             },
             {
-                "name": "بقايا زمان",
-                "time": "03:00 PM - 03:10 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/1480327/"
-            },
-            {
-                "name": "برنامج طاقة الحياة والكون",
-                "time": "03:10 PM - 04:00 PM",
+                "name": "برنامج - خير يبقى",
+                "time": "07:30 PM - 07:40 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "نشرة اخبار الواحدة",
-                "time": "04:00 PM - 04:30 PM",
+                "name": "برنامج - أعلام عمان",
+                "time": "07:40 PM - 07:50 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج محاسن الإسلام",
+                "time": "07:50 PM - 08:06 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج من عمان",
+                "time": "08:06 PM - 09:45 PM",
                 "type": "",
                 "link": ""
             }
@@ -154,22 +160,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1366_2.png",
         "programs": [
             {
-                "name": "سبع صنايع",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (1979)",
-                "link": "https://elcinema.com/work/1769086/"
+                "name": "بيت أبو العيس",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (1993)",
+                "link": "https://elcinema.com/work/2104222/"
+            },
+            {
+                "name": "الأسوار",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (1983)",
+                "link": "https://elcinema.com/work/1254614/"
             },
             {
                 "name": "سهرة تلفزيونية",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "فايز التوش ج1",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (1984)",
-                "link": "https://elcinema.com/work/1538165/"
             }
         ]
     },
@@ -178,22 +184,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1373_2.png",
         "programs": [
             {
-                "name": "Wounded Birds",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2019)",
-                "link": "https://elcinema.com/work/2068130/"
-            },
-            {
-                "name": "Establishment: Osman S3",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2090237/"
-            },
-            {
                 "name": "فيلم",
                 "time": "04:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
+            },
+            {
+                "name": "Hear Me",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2103925/"
+            },
+            {
+                "name": "Saraswatichandra",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2013)",
+                "link": "https://elcinema.com/work/2030017/"
             }
         ]
     },
@@ -202,14 +208,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1193_2.png",
         "programs": [
             {
-                "name": "صبايا الخير",
-                "time": "02:00 PM - 03:30 PM",
-                "type": "برنامج (2011)",
-                "link": "https://elcinema.com/work/2026101/"
+                "name": "برنامج",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "إسأل مع دعاء",
+                "time": "07:00 PM - 07:30 PM",
+                "type": "برنامج (2018)",
+                "link": "https://elcinema.com/work/2051634/"
             },
             {
                 "name": "برنامج الناظر",
-                "time": "03:30 PM - 05:00 PM",
+                "time": "07:30 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -220,22 +232,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1204_2.png",
         "programs": [
             {
+                "name": "Mastooran S2",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2092985/"
+            },
+            {
+                "name": "لعبة القدر",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2019)",
+                "link": "https://elcinema.com/work/2072645/"
+            },
+            {
                 "name": "The Octopus",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2024)",
                 "link": "https://elcinema.com/work/2103810/"
-            },
-            {
-                "name": "غريبة معي",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2019)",
-                "link": "https://elcinema.com/work/2084631/"
-            },
-            {
-                "name": "المشاكل الكبرى ج1",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2014)",
-                "link": "https://elcinema.com/work/2053305/"
             }
         ]
     },
@@ -244,22 +256,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1301_2.png",
         "programs": [
             {
+                "name": "برنامج ناس وناس",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
                 "name": "برنامج علنا",
-                "time": "01:30 PM - 02:30 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "طائر الجنوب",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "مسلسل (2011)",
-                "link": "https://elcinema.com/work/2010807/"
-            },
-            {
-                "name": "برنامج live talk",
-                "time": "03:30 PM - 06:00 PM",
-                "type": "",
-                "link": ""
+                "name": "الرهان",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2084573/"
             }
         ]
     },
@@ -268,22 +280,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1169_2.png",
         "programs": [
             {
-                "name": "برنامج من سيربح المليون",
-                "time": "01:30 PM - 02:30 PM",
+                "name": "محمد: سلطان الفتوحات ج3",
+                "time": "05:30 PM - 06:30 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2102285/"
+            },
+            {
+                "name": "برنامج بتوقيت دبي",
+                "time": "06:30 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "صحاب الأرض",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097153/"
-            },
-            {
-                "name": "Velvet. El Nuevo Imperio",
-                "time": "03:30 PM - 04:30 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2103948/"
+                "name": "برنامج",
+                "time": "07:00 PM - 08:30 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -292,22 +304,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1252_2.png",
         "programs": [
             {
-                "name": "الطاووس",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2067720/"
+                "name": "حبر سري",
+                "time": "06:00 PM - 07:15 PM",
+                "type": "برنامج (2022)",
+                "link": "https://elcinema.com/work/2073893/"
             },
             {
-                "name": "كلبش",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/2045486/"
+                "name": "برنامج",
+                "time": "07:15 PM - 08:00 PM",
+                "type": "",
+                "link": ""
             },
             {
-                "name": "الناس الحلوة",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "برنامج (2017)",
-                "link": "https://elcinema.com/work/2051644/"
+                "name": "برنامج",
+                "time": "08:00 PM - 08:44 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -316,26 +328,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1308_2.png",
         "programs": [
             {
-                "name": "نشرة الثامنة الأخبار",
-                "time": "02:00 PM - 02:30 PM",
+                "name": "نشرة منتصف الليل",
+                "time": "06:00 PM - 06:15 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "النشرة الجوية",
-                "time": "02:30 PM - 02:45 PM",
+                "time": "06:15 PM - 06:20 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج ماوراء القضية",
-                "time": "02:45 PM - 04:00 PM",
-                "type": "",
-                "link": ""
+                "name": "وردة",
+                "time": "06:20 PM - 07:15 PM",
+                "type": "مسلسل (1993)",
+                "link": "https://elcinema.com/work/2050093/"
             },
             {
-                "name": "برنامج منازل الفن",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "برنامج المجلة الصحية",
+                "time": "07:15 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -346,16 +358,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1322_2.png",
         "programs": [
             {
-                "name": "How to Train Your Dragon",
-                "time": "01:00 PM - 03:10 PM",
-                "type": "فيلم (2010)",
-                "link": "https://elcinema.com/work/1163124/"
+                "name": "Black Phone 2",
+                "time": "05:05 PM - 07:00 PM",
+                "type": "فيلم (2025)",
+                "link": "https://elcinema.com/work/2094283/"
             },
             {
-                "name": "A Working Man",
-                "time": "03:10 PM - 05:05 PM",
-                "type": "فيلم (2025)",
-                "link": "https://elcinema.com/work/2091689/"
+                "name": "Hell of a Summer",
+                "time": "07:00 PM - 08:30 PM",
+                "type": "فيلم (2023)",
+                "link": "https://elcinema.com/work/2091926/"
             }
         ]
     },
@@ -364,22 +376,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1328_2.png",
         "programs": [
             {
+                "name": "Lawmen: Bass Reeves",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2081486/"
+            },
+            {
+                "name": "Black Clover S3",
+                "time": "07:00 PM - 07:30 PM",
+                "type": "مسلسل - رسوم متحركة (2019)",
+                "link": "https://elcinema.com/work/2099290/"
+            },
+            {
+                "name": "Black Clover S3",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "مسلسل - رسوم متحركة (2019)",
+                "link": "https://elcinema.com/work/2099290/"
+            },
+            {
                 "name": "FBI S9",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2026)",
                 "link": "https://elcinema.com/work/2102691/"
-            },
-            {
-                "name": "MobLand S2",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2099950/"
-            },
-            {
-                "name": "S.W.A.T.",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/2049780/"
             }
         ]
     },
@@ -388,16 +406,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1289_2.png",
         "programs": [
             {
-                "name": "سبع البرمبة",
-                "time": "02:00 PM - 04:00 PM",
-                "type": "فيلم (2019)",
-                "link": "https://elcinema.com/work/2055503/"
+                "name": "حب في الزنزانة",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "فيلم (1983)",
+                "link": "https://elcinema.com/work/1010301/"
             },
             {
-                "name": "الفرح",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "فيلم (2009)",
-                "link": "https://elcinema.com/work/1011578/"
+                "name": "شعبان الفارس",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (2008)",
+                "link": "https://elcinema.com/work/1010809/"
             }
         ]
     },
@@ -406,28 +424,40 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1129_2.png",
         "programs": [
             {
-                "name": "وتقابل حبيب",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2089079/"
+                "name": "Dirty Laundry",
+                "time": "05:45 PM - 06:15 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2082938/"
             },
             {
-                "name": "برنامج سيليبريتي سكوب",
-                "time": "03:00 PM - 03:30 PM",
-                "type": "",
-                "link": ""
+                "name": "Dirty Laundry",
+                "time": "06:15 PM - 06:45 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2082938/"
             },
             {
-                "name": "Films & Stars",
-                "time": "03:30 PM - 04:00 PM",
-                "type": "برنامج (2008)",
-                "link": "https://elcinema.com/work/2033846/"
+                "name": "Wild Heart",
+                "time": "06:45 PM - 07:15 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2082851/"
             },
             {
-                "name": "Mad Concrete Dreams",
-                "time": "04:00 PM - 04:45 PM",
+                "name": "You Are the One I Love S2",
+                "time": "07:15 PM - 07:45 PM",
                 "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2103641/"
+                "link": "https://elcinema.com/work/2102033/"
+            },
+            {
+                "name": "Sins and Roses",
+                "time": "07:45 PM - 08:15 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2096895/"
+            },
+            {
+                "name": "Only 17 Years Old",
+                "time": "08:15 PM - 08:45 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2100899/"
             }
         ]
     },
@@ -436,22 +466,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1367_2.png",
         "programs": [
             {
-                "name": "برنامج مذكرات",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج هاتريك",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "روج أسود",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2093113/"
             }
         ]
     },
@@ -460,20 +490,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1313_2.png",
         "programs": [
             {
-                "name": "برنامج",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "/work/",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
-                "link": ""
+                "link": "https://elcinema.com/work/"
             },
             {
-                "name": "ليل أم البنات",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2077049/"
+                "name": "تحت الأرض: موسم حار",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2092412/"
             },
             {
                 "name": "سباق للزواج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2000)",
                 "link": "https://elcinema.com/work/1614865/"
             }
@@ -484,14 +514,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1119_2.png",
         "programs": [
             {
-                "name": "التاسعة",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "برنامج (2020)",
-                "link": "https://elcinema.com/work/2025107/"
+                "name": "برنامج رقم 10",
+                "time": "05:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
             },
             {
-                "name": "برنامج من ماسبيرو",
-                "time": "03:00 PM - 05:00 PM",
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -502,22 +538,10 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1194_2.png",
         "programs": [
             {
-                "name": "Lost in Someone's Love",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2020)",
-                "link": "https://elcinema.com/work/2071082/"
-            },
-            {
-                "name": "قانون عمر",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2018)",
-                "link": "https://elcinema.com/work/2049088/"
-            },
-            {
-                "name": "باب الحارة ج5",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2010)",
-                "link": "https://elcinema.com/work/1295836/"
+                "name": "دار غريب",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2021)",
+                "link": "https://elcinema.com/work/2069278/"
             }
         ]
     },
@@ -526,22 +550,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1239_2.png",
         "programs": [
             {
+                "name": "برنامج اللعيب",
+                "time": "05:15 PM - 06:45 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "أشغال شقة جدا",
+                "time": "06:45 PM - 08:00 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2090685/"
+            },
+            {
                 "name": "Esref Rüya",
-                "time": "01:10 PM - 02:08 PM",
+                "time": "08:00 PM - 09:05 PM",
                 "type": "مسلسل (2025)",
                 "link": "https://elcinema.com/work/2095407/"
-            },
-            {
-                "name": "بيت بابا ج2",
-                "time": "02:08 PM - 03:15 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2101728/"
-            },
-            {
-                "name": "يحدث في مصر",
-                "time": "03:15 PM - 05:15 PM",
-                "type": "برنامج (2013)",
-                "link": "https://elcinema.com/work/2026869/"
             }
         ]
     },
@@ -550,28 +574,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1312_2.png",
         "programs": [
             {
-                "name": "أنا وياك",
-                "time": "01:55 PM - 02:30 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2092444/"
+                "name": "الوجه الآخر",
+                "time": "05:40 PM - 06:15 PM",
+                "type": "مسلسل (2018)",
+                "link": "https://elcinema.com/work/2055270/"
             },
             {
-                "name": "ﺍﻷﺧﺒﺎﺭ . ﺍﻷﺧﺒﺎﺭ ﺍﻟﺮﺋﻴﺴﻴﺔ",
-                "time": "02:30 PM - 03:20 PM",
+                "name": "بنكالو",
+                "time": "06:15 PM - 07:00 PM",
+                "type": "مسلسل - سيت كوم (2017)",
+                "link": "https://elcinema.com/work/2052291/"
+            },
+            {
+                "name": "برنامج عبق التراث",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "أحوال الطقس",
-                "time": "03:20 PM - 03:30 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "برنامج للحديث بقية",
-                "time": "03:30 PM - 05:00 PM",
-                "type": "",
-                "link": ""
+                "name": "الدنيا دوارة",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2019)",
+                "link": "https://elcinema.com/work/2056724/"
             }
         ]
     },
@@ -580,20 +604,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1261_2.png",
         "programs": [
             {
-                "name": "Bas Itna Sa Khwaab",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2104241/"
-            },
-            {
-                "name": "Aisi Deewangi Dekhi Nahi Kahi",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/2077810/"
+                "name": "مسلسل",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
             },
             {
                 "name": "مسلسل",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "مسلسل",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -604,28 +628,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1314_2.png",
         "programs": [
             {
-                "name": "صقار",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2043111/"
-            },
-            {
-                "name": "نشرة الأخبار",
-                "time": "03:00 PM - 03:05 PM",
+                "name": "برنامج مسارات",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "حب عمري",
-                "time": "03:05 PM - 04:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "مسلسل (2020)",
                 "link": "https://elcinema.com/work/1442494/"
             },
             {
-                "name": "برنامج بودكاست من الاخر",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "",
-                "link": ""
+                "name": "ضوء أسود",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/1126736/"
             }
         ]
     },
@@ -634,14 +652,14 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1149_2.png",
         "programs": [
             {
-                "name": "برنامج سهرة الخميس",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "",
-                "link": ""
+                "name": "متاهة",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2096848/"
             },
             {
                 "name": "برنامج روتانا سبورت مع وليد",
-                "time": "03:00 PM - 04:30 PM",
+                "time": "07:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -652,16 +670,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1148_2.png",
         "programs": [
             {
-                "name": "ثانية واحدة",
-                "time": "02:00 PM - 04:00 PM",
-                "type": "فيلم (2021)",
-                "link": "https://elcinema.com/work/2065401/"
+                "name": "هالة شو",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "برنامج (2004)",
+                "link": "https://elcinema.com/work/2026669/"
             },
             {
-                "name": "خير وبركة",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "فيلم (2017)",
-                "link": "https://elcinema.com/work/2046547/"
+                "name": "بلبل حيران",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (2010)",
+                "link": "https://elcinema.com/work/1684488/"
             }
         ]
     },
@@ -670,22 +688,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1278_2.png",
         "programs": [
             {
-                "name": "الثمن",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2076120/"
+                "name": "Katha Ankahee",
+                "time": "05:30 PM - 06:15 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2088038/"
             },
             {
-                "name": "أنا وبابا وماما ج2",
-                "time": "03:00 PM - 03:30 PM",
-                "type": "مسلسل (2015)",
-                "link": "https://elcinema.com/work/2037320/"
+                "name": "ساحرة الجنوب ج2",
+                "time": "06:15 PM - 07:00 PM",
+                "type": "مسلسل (2016)",
+                "link": "https://elcinema.com/work/2026126/"
             },
             {
-                "name": "برنامج يا مساء الأنوار",
-                "time": "03:30 PM - 05:30 PM",
-                "type": "",
-                "link": ""
+                "name": "إسود فاتح",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2057855/"
+            },
+            {
+                "name": "صباحك مصري",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "برنامج (2014)",
+                "link": "https://elcinema.com/work/2034283/"
             }
         ]
     },
@@ -694,20 +718,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1401_2.png",
         "programs": [
             {
+                "name": "مارستان",
+                "time": "05:35 PM - 06:15 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2092250/"
+            },
+            {
                 "name": "برنامج سوق الذهب",
-                "time": "01:00 PM - 03:10 PM",
+                "time": "06:15 PM - 07:15 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج البوسطجي",
-                "time": "03:10 PM - 03:50 PM",
+                "name": "برنامج",
+                "time": "07:15 PM - 08:25 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج أوتوبيس 333",
-                "time": "03:50 PM - 04:30 PM",
+                "name": "برنامج جيم أوفر",
+                "time": "08:25 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -718,16 +748,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1391_2.png",
         "programs": [
             {
-                "name": "The Revenant",
-                "time": "01:00 PM - 03:35 PM",
-                "type": "فيلم (2015)",
-                "link": "https://elcinema.com/work/2034058/"
+                "name": "The Rebound",
+                "time": "05:20 PM - 07:00 PM",
+                "type": "فيلم (2009)",
+                "link": "https://elcinema.com/work/2000019/"
             },
             {
-                "name": "Charlie Countryman",
-                "time": "03:35 PM - 05:20 PM",
-                "type": "فيلم (2013)",
-                "link": "https://elcinema.com/work/2020050/"
+                "name": "The Other Side of Fear",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "فيلم (2020)",
+                "link": "https://elcinema.com/work/2095986/"
+            },
+            {
+                "name": "The Revenant",
+                "time": "08:00 PM - 10:30 PM",
+                "type": "فيلم (2015)",
+                "link": "https://elcinema.com/work/2034058/"
             }
         ]
     },
@@ -736,20 +772,14 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1383_2.png",
         "programs": [
             {
-                "name": "برنامج وسط الخبر",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "برنامج يحكى أن",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
                 "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج ملعب الوسط",
+                "time": "07:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -760,22 +790,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1199_2.png",
         "programs": [
             {
-                "name": "إجازة مفتوحة",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2068034/"
+                "name": "حكايات بنات ج4",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2061340/"
             },
             {
-                "name": "بين السطور",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2078206/"
+                "name": "زلزال",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2019)",
+                "link": "https://elcinema.com/work/2006065/"
             },
             {
-                "name": "النص التاني",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097539/"
+                "name": "أنا شهيرة ... أنا الخائن",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/2046749/"
             }
         ]
     },
@@ -784,26 +814,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1177_2.png",
         "programs": [
             {
-                "name": "شاي خانة",
-                "time": "01:30 PM - 02:30 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097542/"
-            },
-            {
-                "name": "برنامج مساء دبي",
-                "time": "02:30 PM - 03:30 PM",
+                "name": "برنامج دار الحي",
+                "time": "06:00 PM - 06:30 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "السيرك",
-                "time": "03:30 PM - 04:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2091893/"
+                "name": "أمنيات بعيدة",
+                "time": "06:30 PM - 07:05 PM",
+                "type": "مسلسل (2019)",
+                "link": "https://elcinema.com/work/2049759/"
             },
             {
-                "name": "برنامج فرسان الميدان",
-                "time": "04:00 PM - 04:30 PM",
+                "name": "الفقرة الدينية",
+                "time": "07:05 PM - 07:15 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج بنشدك حتا",
+                "time": "07:15 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -814,22 +844,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1213_2.png",
         "programs": [
             {
-                "name": "Tony",
-                "time": "01:00 PM - 02:45 PM",
-                "type": "فيلم (2026)",
-                "link": "https://elcinema.com/work/2099885/"
-            },
-            {
-                "name": "Black Bag",
-                "time": "02:45 PM - 04:20 PM",
-                "type": "فيلم (2025)",
-                "link": "https://elcinema.com/work/2090949/"
-            },
-            {
                 "name": "Lee",
                 "time": "04:20 PM - 06:15 PM",
                 "type": "فيلم (2023)",
                 "link": "https://elcinema.com/work/2085630/"
+            },
+            {
+                "name": "Tony",
+                "time": "06:15 PM - 08:00 PM",
+                "type": "فيلم (2026)",
+                "link": "https://elcinema.com/work/2099885/"
+            },
+            {
+                "name": "Aftersun",
+                "time": "08:00 PM - 10:05 PM",
+                "type": "فيلم (2022)",
+                "link": "https://elcinema.com/work/2076760/"
             }
         ]
     },
@@ -838,22 +868,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1134_2.png",
         "programs": [
             {
-                "name": "بابا جه",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "حضرة المتهم أبي",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2006)",
+                "link": "https://elcinema.com/work/1010313/"
+            },
+            {
+                "name": "خيط حرير",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2061474/"
+            },
+            {
+                "name": "تيتا زوزو",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2082853/"
-            },
-            {
-                "name": "على قد الحب",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097692/"
-            },
-            {
-                "name": "زينهم",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2082777/"
+                "link": "https://elcinema.com/work/2086420/"
             }
         ]
     },
@@ -862,22 +892,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1137_2.png",
         "programs": [
             {
-                "name": "برنامج مرصد الأزهر",
-                "time": "02:00 PM - 02:30 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "برنامج أطياف",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "",
-                "link": ""
-            },
-            {
                 "name": "ولاد الشمس",
                 "time": "03:30 PM - 06:30 PM",
                 "type": "مسلسل (2025)",
                 "link": "https://elcinema.com/work/2091797/"
+            },
+            {
+                "name": "برنامج",
+                "time": "06:30 PM - 09:00 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -886,16 +910,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1323_2.png",
         "programs": [
             {
-                "name": "Jurassic World: Fallen Kingdom",
-                "time": "02:00 PM - 04:15 PM",
-                "type": "فيلم (2018)",
-                "link": "https://elcinema.com/work/2046544/"
+                "name": "Stopmotion",
+                "time": "06:00 PM - 07:45 PM",
+                "type": "فيلم (2023)",
+                "link": "https://elcinema.com/work/2084047/"
             },
             {
-                "name": "Along Came a Spider",
-                "time": "04:15 PM - 06:00 PM",
-                "type": "فيلم (2001)",
-                "link": "https://elcinema.com/work/2005163/"
+                "name": "Suitable Flesh",
+                "time": "07:45 PM - 09:30 PM",
+                "type": "فيلم (2023)",
+                "link": "https://elcinema.com/work/2079393/"
             }
         ]
     },
@@ -904,20 +928,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1374_2.png",
         "programs": [
             {
-                "name": "أبو العروسة",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/2049280/"
-            },
-            {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "أبو العروسة",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/2049280/"
+            },
+            {
+                "name": "فترة دينية",
+                "time": "08:00 PM - 11:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -928,16 +952,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1358_2.png",
         "programs": [
             {
-                "name": "إنت حبيبي وبس",
-                "time": "02:00 PM - 04:00 PM",
-                "type": "فيلم (2019)",
-                "link": "https://elcinema.com/work/2057823/"
+                "name": "الكيت كات",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "فيلم (1991)",
+                "link": "https://elcinema.com/work/1007370/"
             },
             {
-                "name": "إجازة بالعافية",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "فيلم (1966)",
-                "link": "https://elcinema.com/work/1000377/"
+                "name": "نور عيني",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (2010)",
+                "link": "https://elcinema.com/work/1992899/"
             }
         ]
     },
@@ -946,22 +970,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1264_2.png",
         "programs": [
             {
+                "name": "كرسي الزعيم",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2019)",
+                "link": "https://elcinema.com/work/2056502/"
+            },
+            {
                 "name": "قلم رصاص",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "مسلسل (2024)",
                 "link": "https://elcinema.com/work/2081770/"
             },
             {
-                "name": "سوق الكانتو",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2077352/"
-            },
-            {
-                "name": "ظلم المصطبة",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2090520/"
+                "name": "ذياب هباب الريح",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2073581/"
             }
         ]
     },
@@ -970,22 +994,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1309_2.png",
         "programs": [
             {
+                "name": "نفس",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2091703/"
+            },
+            {
+                "name": "على قد الحب",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097692/"
+            },
+            {
                 "name": "Zamanin Kapilari",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2024)",
                 "link": "https://elcinema.com/work/2086034/"
-            },
-            {
-                "name": "في لحظة",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2091822/"
-            },
-            {
-                "name": "بناية هب الريح",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2068828/"
             }
         ]
     },
@@ -994,26 +1018,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1216_2.png",
         "programs": [
             {
-                "name": "مش مهم الاسم",
-                "time": "01:30 PM - 02:15 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2087137/"
-            },
-            {
-                "name": "البطل",
-                "time": "02:15 PM - 02:45 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2091738/"
-            },
-            {
                 "name": "برنامج",
-                "time": "02:45 PM - 03:30 PM",
+                "time": "05:30 PM - 06:30 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "03:30 PM - 04:30 PM",
+                "time": "06:30 PM - 07:30 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "07:30 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1024,16 +1042,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1324_2.png",
         "programs": [
             {
-                "name": "McLaren",
-                "time": "01:30 PM - 03:00 PM",
-                "type": "فيلم (2017)",
-                "link": "https://elcinema.com/work/2049172/"
+                "name": "The Old Oak",
+                "time": "04:45 PM - 06:45 PM",
+                "type": "فيلم (2023)",
+                "link": "https://elcinema.com/work/2081020/"
             },
             {
-                "name": "Winner",
-                "time": "03:00 PM - 04:45 PM",
-                "type": "فيلم (2024)",
-                "link": "https://elcinema.com/work/2088905/"
+                "name": "Fantasy Life",
+                "time": "06:45 PM - 08:15 PM",
+                "type": "فيلم (2025)",
+                "link": "https://elcinema.com/work/2098948/"
+            },
+            {
+                "name": "Hamlet Within",
+                "time": "08:15 PM - 10:15 PM",
+                "type": "فيلم (2022)",
+                "link": "https://elcinema.com/work/2092749/"
             }
         ]
     },
@@ -1042,20 +1066,14 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1325_2.png",
         "programs": [
             {
-                "name": "The Muppets Take Manhattan",
-                "time": "12:30 PM - 02:30 PM",
-                "type": "فيلم (1984)",
-                "link": "https://elcinema.com/work/2063811/"
-            },
-            {
-                "name": "Lyle, Lyle, Crocodile",
-                "time": "02:30 PM - 04:15 PM",
-                "type": "فيلم (2022)",
-                "link": "https://elcinema.com/work/2074594/"
+                "name": "Little Women",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "فيلم (1994)",
+                "link": "https://elcinema.com/work/2001389/"
             },
             {
                 "name": "The Smurfs",
-                "time": "04:15 PM - 06:00 PM",
+                "time": "08:00 PM - 09:45 PM",
                 "type": "فيلم (2011)",
                 "link": "https://elcinema.com/work/2004859/"
             }
@@ -1066,16 +1084,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1212_2.png",
         "programs": [
             {
-                "name": "Once I Was a Beehive",
-                "time": "01:45 PM - 03:35 PM",
-                "type": "فيلم (2015)",
-                "link": "https://elcinema.com/work/2047552/"
+                "name": "The Courier",
+                "time": "05:20 PM - 07:05 PM",
+                "type": "فيلم (2019)",
+                "link": "https://elcinema.com/work/2059734/"
             },
             {
-                "name": "Big Eyes",
-                "time": "03:35 PM - 05:20 PM",
-                "type": "فيلم (2014)",
-                "link": "https://elcinema.com/work/2029559/"
+                "name": "The Martian",
+                "time": "07:05 PM - 09:25 PM",
+                "type": "فيلم (2015)",
+                "link": "https://elcinema.com/work/2034097/"
             }
         ]
     },
@@ -1084,22 +1102,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1399_2.png",
         "programs": [
             {
+                "name": "ستيلتو",
+                "time": "06:00 PM - 07:05 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2071513/"
+            },
+            {
                 "name": "الحصان الأسود",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "07:05 PM - 07:45 PM",
                 "type": "مسلسل (2017)",
                 "link": "https://elcinema.com/work/2044082/"
             },
             {
                 "name": "نقطة سودة",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "07:45 PM - 08:45 PM",
                 "type": "مسلسل (2024)",
                 "link": "https://elcinema.com/work/2084070/"
-            },
-            {
-                "name": "يونس ولد فضة",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2016)",
-                "link": "https://elcinema.com/work/2019524/"
             }
         ]
     },
@@ -1108,22 +1126,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1394_2.png",
         "programs": [
             {
-                "name": "Treme S4",
-                "time": "02:00 PM - 03:05 PM",
-                "type": "مسلسل (2013)",
-                "link": "https://elcinema.com/work/2103910/"
+                "name": "The Gilded Age S4",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2101574/"
             },
             {
-                "name": "Rome S2",
-                "time": "03:05 PM - 04:05 PM",
-                "type": "مسلسل (2007)",
-                "link": "https://elcinema.com/work/2062989/"
+                "name": "Banshee S2",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2014)",
+                "link": "https://elcinema.com/work/2003398/"
             },
             {
-                "name": "The Outsider",
-                "time": "04:05 PM - 04:55 PM",
-                "type": "مسلسل (2020)",
-                "link": "https://elcinema.com/work/2060836/"
+                "name": "Hardcore TV",
+                "time": "08:00 PM - 08:30 PM",
+                "type": "مسلسل (1992)",
+                "link": "https://elcinema.com/work/2104223/"
             }
         ]
     },
@@ -1132,20 +1150,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1246_2.png",
         "programs": [
             {
-                "name": "آسر",
-                "time": "01:30 PM - 02:30 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2093010/"
+                "name": "وين كنتي ج1",
+                "time": "05:30 PM - 06:30 PM",
+                "type": "مسلسل (2016)",
+                "link": "https://elcinema.com/work/2043599/"
             },
             {
-                "name": "برنامج رياضي",
-                "time": "02:30 PM - 04:00 PM",
-                "type": "",
-                "link": ""
+                "name": "لولا الحب",
+                "time": "06:30 PM - 07:15 PM",
+                "type": "مسلسل (2012)",
+                "link": "https://elcinema.com/work/2010351/"
+            },
+            {
+                "name": "علاقات خاصة",
+                "time": "07:15 PM - 08:00 PM",
+                "type": "مسلسل (2015)",
+                "link": "https://elcinema.com/work/2033547/"
             },
             {
                 "name": "نشرة أخبار",
-                "time": "04:00 PM - 04:30 PM",
+                "time": "08:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1156,16 +1180,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1341_2.png",
         "programs": [
             {
-                "name": "سعادة المجنون",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "المحافظة 15",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097143/"
+                "link": "https://elcinema.com/work/2096967/"
             },
             {
-                "name": "جواب اعتقال",
-                "time": "03:00 PM - 05:00 PM",
-                "type": "فيلم (2017)",
-                "link": "https://elcinema.com/work/2041204/"
+                "name": "عرب وود",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "برنامج (2015)",
+                "link": "https://elcinema.com/work/2036019/"
+            },
+            {
+                "name": "سعادة المجنون",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097143/"
             }
         ]
     },
@@ -1175,19 +1205,19 @@
         "programs": [
             {
                 "name": "برنامج جو شو",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "التغريبة الفلسطينية",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "مسلسل (2004)",
                 "link": "https://elcinema.com/work/1002894/"
             },
             {
-                "name": "برنامج ضفاف",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "برنامج حقائق علمية صادمة",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -1198,22 +1228,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1405_2.png",
         "programs": [
             {
-                "name": "الحب لا يفهم الكلام",
-                "time": "01:30 PM - 02:30 PM",
-                "type": "مسلسل (2016)",
-                "link": "https://elcinema.com/work/2051110/"
-            },
-            {
-                "name": "Establishment: Osman S1",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "مسلسل (2019)",
-                "link": "https://elcinema.com/work/2060082/"
+                "name": "My Siblings S3",
+                "time": "05:30 PM - 06:30 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2083226/"
             },
             {
                 "name": "Brave and Beautiful",
-                "time": "03:30 PM - 04:30 PM",
+                "time": "06:30 PM - 07:30 PM",
                 "type": "مسلسل (2016)",
                 "link": "https://elcinema.com/work/2045641/"
+            },
+            {
+                "name": "الحب لا يفهم الكلام",
+                "time": "07:30 PM - 08:30 PM",
+                "type": "مسلسل (2016)",
+                "link": "https://elcinema.com/work/2051110/"
             }
         ]
     },
@@ -1222,22 +1252,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1392_2.png",
         "programs": [
             {
-                "name": "Penguins of Madagascar",
-                "time": "12:50 PM - 02:20 PM",
-                "type": "فيلم - رسوم متحركة (2014)",
-                "link": "https://elcinema.com/work/2030995/"
+                "name": "The Secret Life of Pets 2",
+                "time": "05:20 PM - 06:45 PM",
+                "type": "فيلم - رسوم متحركة (2019)",
+                "link": "https://elcinema.com/work/2046437/"
             },
             {
-                "name": "Rise of the Guardians",
-                "time": "02:20 PM - 03:55 PM",
-                "type": "فيلم - رسوم متحركة (2012)",
-                "link": "https://elcinema.com/work/2008784/"
+                "name": "Barbie Dreamtopia: Festival of Fun",
+                "time": "06:45 PM - 07:30 PM",
+                "type": "فيلم (2017)",
+                "link": "https://elcinema.com/work/2097205/"
             },
             {
-                "name": "The Secret Life of Pets",
-                "time": "03:55 PM - 05:20 PM",
-                "type": "فيلم - رسوم متحركة (2016)",
-                "link": "https://elcinema.com/work/2037992/"
+                "name": "Lego Marvel Spider-Man: Vexed by Venom",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "فيلم - رسوم متحركة (2019)",
+                "link": "https://elcinema.com/work/2096503/"
+            },
+            {
+                "name": "Harry Potter and the Order of the Phoenix",
+                "time": "08:00 PM - 10:30 PM",
+                "type": "فيلم (2007)",
+                "link": "https://elcinema.com/work/2001114/"
             }
         ]
     },
@@ -1246,22 +1282,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1315_2.png",
         "programs": [
             {
-                "name": "Deep in Love",
-                "time": "01:00 PM - 02:15 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2096892/"
+                "name": "Different Lives",
+                "time": "05:30 PM - 06:30 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2101766/"
             },
             {
-                "name": "A.B.I.",
-                "time": "02:15 PM - 03:20 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2098870/"
+                "name": "برنامج",
+                "time": "06:30 PM - 07:00 PM",
+                "type": "",
+                "link": ""
             },
             {
-                "name": "الميراج",
-                "time": "03:20 PM - 04:30 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2102846/"
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -1270,20 +1312,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1135_2.png",
         "programs": [
             {
-                "name": "الفتوة",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2020)",
-                "link": "https://elcinema.com/work/2059504/"
-            },
-            {
-                "name": "مفتاح صول",
-                "time": "03:00 PM - 04:00 PM",
+                "name": "مطر صيف",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2069681/"
+                "link": "https://elcinema.com/work/2024934/"
             },
             {
-                "name": "برنامج وثائقي",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "برنامج صباح الإمارات",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج علوم الدار",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -1294,16 +1336,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1205_2.png",
         "programs": [
             {
-                "name": "رهبة",
-                "time": "01:00 PM - 03:00 PM",
-                "type": "فيلم (2023)",
-                "link": "https://elcinema.com/work/2078223/"
+                "name": "سوتس",
+                "time": "05:25 PM - 06:15 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2072854/"
             },
             {
-                "name": "شوجر دادي",
-                "time": "03:00 PM - 04:40 PM",
-                "type": "فيلم (2023)",
-                "link": "https://elcinema.com/work/2077944/"
+                "name": "البورد",
+                "time": "06:15 PM - 07:10 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2083700/"
+            },
+            {
+                "name": "التجربة المكسيكية",
+                "time": "07:10 PM - 08:45 PM",
+                "type": "فيلم (2024)",
+                "link": "https://elcinema.com/work/2076573/"
             }
         ]
     },
@@ -1312,22 +1360,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1156_2.png",
         "programs": [
             {
-                "name": "مساء الفن",
-                "time": "01:30 PM - 03:00 PM",
-                "type": "برنامج (2016)",
-                "link": "https://elcinema.com/work/2042462/"
+                "name": "فيه حاجة غلط",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (1983)",
+                "link": "https://elcinema.com/work/1483602/"
             },
             {
-                "name": "المصراوية ج2: في الريف والبنادر",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2009)",
-                "link": "https://elcinema.com/work/1666909/"
+                "name": "الثعلب",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (1993)",
+                "link": "https://elcinema.com/work/1579618/"
             },
             {
-                "name": "بالحجم العائلي",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2018)",
-                "link": "https://elcinema.com/work/2039406/"
+                "name": "الرجل الآخر",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (1999)",
+                "link": "https://elcinema.com/work/1654800/"
             }
         ]
     },
@@ -1336,14 +1384,8 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1198_2.png",
         "programs": [
             {
-                "name": "فيلم عربي",
-                "time": "02:00 PM - 04:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
                 "name": "برنامج",
-                "time": "04:00 PM - 06:00 PM",
+                "time": "06:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1355,21 +1397,27 @@
         "programs": [
             {
                 "name": "Dexter S3",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "05:35 PM - 06:30 PM",
                 "type": "مسلسل (2008)",
                 "link": "https://elcinema.com/work/2067948/"
             },
             {
                 "name": "Dexter S3",
-                "time": "03:00 PM - 03:55 PM",
+                "time": "06:30 PM - 07:15 PM",
                 "type": "مسلسل (2008)",
                 "link": "https://elcinema.com/work/2067948/"
             },
             {
-                "name": "The Mentalist S4",
-                "time": "03:55 PM - 04:30 PM",
-                "type": "مسلسل (2011)",
-                "link": "https://elcinema.com/work/2017610/"
+                "name": "Homicide for the Holidays S6",
+                "time": "07:15 PM - 08:00 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2083406/"
+            },
+            {
+                "name": "Animal Kingdom S6",
+                "time": "08:00 PM - 08:50 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2074651/"
             }
         ]
     },
@@ -1378,22 +1426,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1349_2.png",
         "programs": [
             {
-                "name": "ضوء أسود",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2084085/"
-            },
-            {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "أولاد الراعي",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097293/"
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "فترة دينية",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -1402,28 +1450,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1174_2.png",
         "programs": [
             {
-                "name": "حبر سري",
-                "time": "02:00 PM - 03:30 PM",
-                "type": "برنامج (2022)",
-                "link": "https://elcinema.com/work/2073893/"
+                "name": "كلبش",
+                "time": "05:29 PM - 06:35 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/2045486/"
             },
             {
-                "name": "برنامج Summary",
-                "time": "03:30 PM - 04:00 PM",
+                "name": "حسين على الهوا",
+                "time": "06:35 PM - 07:00 PM",
+                "type": "برنامج (2001)",
+                "link": "https://elcinema.com/work/2009945/"
+            },
+            {
+                "name": "برنامج الدكتور",
+                "time": "07:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "برنامج",
-                "time": "04:00 PM - 04:25 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "الطاووس",
-                "time": "04:25 PM - 05:29 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2067720/"
             }
         ]
     },
@@ -1432,10 +1474,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1259_2.png",
         "programs": [
             {
-                "name": "Gadar 2",
-                "time": "02:00 PM - 04:49 PM",
-                "type": "فيلم (2023)",
-                "link": "https://elcinema.com/work/2081418/"
+                "name": "Parineetii",
+                "time": "05:30 PM - 06:20 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2091668/"
+            },
+            {
+                "name": "Parineetii",
+                "time": "06:20 PM - 07:05 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2091668/"
+            },
+            {
+                "name": "Mannat: Harr Khushi Paane Ki",
+                "time": "07:05 PM - 08:15 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2098222/"
+            },
+            {
+                "name": "Seher Hone Ko Hai",
+                "time": "08:15 PM - 08:45 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2099382/"
             }
         ]
     },
@@ -1444,16 +1504,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1242_2.png",
         "programs": [
             {
-                "name": "Ben 10",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2005)",
-                "link": "https://elcinema.com/work/2025597/"
+                "name": "Ekans - Snakes Awake",
+                "time": "05:00 PM - 07:00 PM",
+                "type": "مسلسل - رسوم متحركة (2021)",
+                "link": "https://elcinema.com/work/2074916/"
             },
             {
-                "name": "The Tom and Jerry Show S5",
-                "time": "03:00 PM - 05:00 PM",
-                "type": "مسلسل - رسوم متحركة (2021)",
-                "link": "https://elcinema.com/work/2072973/"
+                "name": "We Bare Bears S1",
+                "time": "07:00 PM - 09:00 PM",
+                "type": "مسلسل (2014)",
+                "link": "https://elcinema.com/work/2052623/"
             }
         ]
     },
@@ -1462,22 +1522,10 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1299_2.png",
         "programs": [
             {
-                "name": "برنامج كرڤان",
-                "time": "01:30 PM - 02:30 PM",
+                "name": "برنامج دنيا يا دنيا",
+                "time": "05:30 PM - 08:30 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "مولانا",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097150/"
-            },
-            {
-                "name": "ولاد سلطان",
-                "time": "03:30 PM - 04:30 PM",
-                "type": "مسلسل (2020)",
-                "link": "https://elcinema.com/work/2065574/"
             }
         ]
     },
@@ -1486,10 +1534,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1404_2.png",
         "programs": [
             {
-                "name": "Guardians of the Galaxy Vol. 3",
-                "time": "02:00 PM - 04:30 PM",
-                "type": "فيلم (2023)",
-                "link": "https://elcinema.com/work/2047961/"
+                "name": "Pain & Gain",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "فيلم (2013)",
+                "link": "https://elcinema.com/work/2019390/"
+            },
+            {
+                "name": "Love, Rosie",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (2014)",
+                "link": "https://elcinema.com/work/2034054/"
             }
         ]
     },
@@ -1498,22 +1552,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1340_2.png",
         "programs": [
             {
-                "name": "حفلات موسم الرياض: عبدالمجيد عبدالله",
-                "time": "02:00 PM - 03:30 PM",
-                "type": "",
-                "link": ""
+                "name": "العبقري",
+                "time": "06:00 PM - 06:37 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2089665/"
+            },
+            {
+                "name": "العبقري",
+                "time": "06:37 PM - 07:10 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2089665/"
+            },
+            {
+                "name": "شرارة",
+                "time": "07:10 PM - 08:10 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2098111/"
             },
             {
                 "name": "دكة العبيد",
-                "time": "03:30 PM - 04:20 PM",
+                "time": "08:10 PM - 08:55 PM",
                 "type": "مسلسل (2023)",
                 "link": "https://elcinema.com/work/2077316/"
-            },
-            {
-                "name": "كان ياما كان",
-                "time": "04:20 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2096531/"
             }
         ]
     },
@@ -1522,22 +1582,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1330_2.png",
         "programs": [
             {
-                "name": "A Good Day to Die Hard",
-                "time": "01:00 PM - 02:35 PM",
-                "type": "فيلم (2013)",
-                "link": "https://elcinema.com/work/2006602/"
+                "name": "Battle for Incheon: Operation Chromite",
+                "time": "05:45 PM - 07:30 PM",
+                "type": "فيلم (2016)",
+                "link": "https://elcinema.com/work/2043917/"
             },
             {
-                "name": "Nightbitch",
-                "time": "02:35 PM - 04:10 PM",
-                "type": "فيلم (2024)",
-                "link": "https://elcinema.com/work/2085837/"
-            },
-            {
-                "name": "Gasoline Alley",
-                "time": "04:10 PM - 05:45 PM",
-                "type": "فيلم (2022)",
-                "link": "https://elcinema.com/work/2072931/"
+                "name": "Shifting Gears",
+                "time": "07:30 PM - 09:10 PM",
+                "type": "فيلم (2018)",
+                "link": "https://elcinema.com/work/2064021/"
             }
         ]
     },
@@ -1546,22 +1600,10 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1132_2.png",
         "programs": [
             {
-                "name": "The Lucky One",
-                "time": "02:00 PM - 03:30 PM",
+                "name": "The Hunger Games",
+                "time": "06:00 PM - 08:30 PM",
                 "type": "فيلم (2012)",
-                "link": "https://elcinema.com/work/2008442/"
-            },
-            {
-                "name": "Films & Stars",
-                "time": "03:30 PM - 04:00 PM",
-                "type": "برنامج (2008)",
-                "link": "https://elcinema.com/work/2033846/"
-            },
-            {
-                "name": "Ghosts of Girlfriends Past",
-                "time": "04:00 PM - 05:35 PM",
-                "type": "فيلم (2009)",
-                "link": "https://elcinema.com/work/1999988/"
+                "link": "https://elcinema.com/work/2005770/"
             }
         ]
     },
@@ -1570,22 +1612,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1329_2.png",
         "programs": [
             {
+                "name": "The Amazing Race",
+                "time": "05:00 PM - 06:05 PM",
+                "type": "مسلسل (2001)",
+                "link": "https://elcinema.com/work/2016834/"
+            },
+            {
                 "name": "Prison Break S2",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "06:05 PM - 07:05 PM",
                 "type": "مسلسل (2006)",
                 "link": "https://elcinema.com/work/2061923/"
             },
             {
-                "name": "Little Disasters",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2097110/"
-            },
-            {
-                "name": "برنامج Jamie's 20 Minute Christmas Meals",
-                "time": "04:00 PM - 05:00 PM",
+                "name": "برنامج Jamie's Christmas Shortcuts",
+                "time": "07:05 PM - 08:05 PM",
                 "type": "",
                 "link": ""
+            },
+            {
+                "name": "Little Disasters",
+                "time": "08:05 PM - 09:00 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2097110/"
             }
         ]
     },
@@ -1594,22 +1642,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1398_2.png",
         "programs": [
             {
-                "name": "برنامج",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "",
-                "link": ""
+                "name": "أهل الراية ج2: شهامة الكبار",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2010)",
+                "link": "https://elcinema.com/work/1974466/"
+            },
+            {
+                "name": "بخمس أرواح",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097149/"
             },
             {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "الحجاج",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2003)",
-                "link": "https://elcinema.com/work/1305484/"
             }
         ]
     },
@@ -1618,34 +1666,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1336_2.png",
         "programs": [
             {
-                "name": "برنامج حديث الروح",
-                "time": "02:00 PM - 02:15 PM",
+                "name": "مسرحية",
+                "time": "05:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "يوميات ونيس ج4",
-                "time": "02:15 PM - 03:00 PM",
-                "type": "مسلسل (1997)",
-                "link": "https://elcinema.com/work/1011314/"
+                "name": "رابعة تعود",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (1996)",
+                "link": "https://elcinema.com/work/1011388/"
             },
             {
-                "name": "برنامج مواقف وطرائف",
-                "time": "03:00 PM - 03:30 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "الموسيقي العربية",
-                "time": "03:30 PM - 04:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "عائلة الأستاذ شلش",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (1990)",
-                "link": "https://elcinema.com/work/1475094/"
+                "name": "أم العريف",
+                "time": "08:00 PM - 08:30 PM",
+                "type": "مسلسل - فوازير (1992)",
+                "link": "https://elcinema.com/work/1011341/"
             }
         ]
     },
@@ -1654,26 +1690,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1130_2.png",
         "programs": [
             {
-                "name": "برنامج the inside line",
-                "time": "02:00 PM - 02:30 PM",
+                "name": "برنامج هيروينز",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "برنامج the football review",
-                "time": "02:30 PM - 03:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "Digimon Beatbreak",
-                "time": "03:00 PM - 03:30 PM",
-                "type": "مسلسل - رسوم متحركة (2025)",
-                "link": "https://elcinema.com/work/2095931/"
             },
             {
                 "name": "ابرز لحظات بطولة العالم للراليات 2026",
-                "time": "03:30 PM - 04:30 PM",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "مستر بين",
+                "time": "08:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1684,22 +1714,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1371_2.png",
         "programs": [
             {
-                "name": "In Between",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2013)",
-                "link": "https://elcinema.com/work/2040535/"
+                "name": "فيلم",
+                "time": "05:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
             },
             {
-                "name": "The Family",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2078887/"
+                "name": "Forbidden Apple S6",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2089571/"
             },
             {
-                "name": "الأوراق المتساقطة 3",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2008)",
-                "link": "https://elcinema.com/work/2010024/"
+                "name": "ريا وسكينة",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2005)",
+                "link": "https://elcinema.com/work/1326791/"
             }
         ]
     },
@@ -1708,20 +1738,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1168_2.png",
         "programs": [
             {
-                "name": "آسر",
-                "time": "01:30 PM - 02:30 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2093010/"
+                "name": "وين كنتي ج1",
+                "time": "05:30 PM - 06:30 PM",
+                "type": "مسلسل (2016)",
+                "link": "https://elcinema.com/work/2043599/"
             },
             {
-                "name": "برنامج رياضي",
-                "time": "02:30 PM - 04:00 PM",
-                "type": "",
-                "link": ""
+                "name": "لولا الحب",
+                "time": "06:30 PM - 07:15 PM",
+                "type": "مسلسل (2012)",
+                "link": "https://elcinema.com/work/2010351/"
+            },
+            {
+                "name": "علاقات خاصة",
+                "time": "07:15 PM - 08:00 PM",
+                "type": "مسلسل (2015)",
+                "link": "https://elcinema.com/work/2033547/"
             },
             {
                 "name": "نشرة أخبار",
-                "time": "04:00 PM - 04:30 PM",
+                "time": "08:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1732,22 +1768,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1390_2.png",
         "programs": [
             {
+                "name": "Cranberry Sorbet S2",
+                "time": "05:20 PM - 06:10 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2086861/"
+            },
+            {
                 "name": "Forbidden Apple S5",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "06:10 PM - 07:00 PM",
                 "type": "مسلسل (2021)",
                 "link": "https://elcinema.com/work/2079256/"
             },
             {
-                "name": "My Siblings S4",
-                "time": "03:00 PM - 03:45 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2084013/"
+                "name": "Forbidden Apple S5",
+                "time": "07:00 PM - 07:45 PM",
+                "type": "مسلسل (2021)",
+                "link": "https://elcinema.com/work/2079256/"
             },
             {
-                "name": "Kizil Goncalar S2",
-                "time": "03:45 PM - 04:30 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2097787/"
+                "name": "Forbidden Apple S5",
+                "time": "07:45 PM - 08:40 PM",
+                "type": "مسلسل (2021)",
+                "link": "https://elcinema.com/work/2079256/"
             }
         ]
     },
@@ -1756,14 +1798,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1203_2.png",
         "programs": [
             {
-                "name": "برنامج On Set",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "فيلم عربي",
+                "time": "05:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج معكم منى الشاذلي",
-                "time": "03:00 PM - 05:00 PM",
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج On Set",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -1774,16 +1822,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1176_2.png",
         "programs": [
             {
-                "name": "سنة أولى نصب",
-                "time": "02:00 PM - 04:00 PM",
-                "type": "فيلم (2004)",
-                "link": "https://elcinema.com/work/1010164/"
+                "name": "ألو.. أنا القطة",
+                "time": "06:00 PM - 08:00 PM",
+                "type": "فيلم (1975)",
+                "link": "https://elcinema.com/work/1011260/"
             },
             {
-                "name": "حياتي عذاب",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "فيلم (1979)",
-                "link": "https://elcinema.com/work/1619698/"
+                "name": "المليونير الفقير",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (1959)",
+                "link": "https://elcinema.com/work/1531948/"
             }
         ]
     },
@@ -1792,16 +1840,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1290_2.png",
         "programs": [
             {
-                "name": "مساء DMC",
-                "time": "02:00 PM - 03:30 PM",
-                "type": "برنامج (2017)",
-                "link": "https://elcinema.com/work/2045927/"
-            },
-            {
                 "name": "فيلم عربي",
                 "time": "03:30 PM - 06:17 PM",
                 "type": "",
                 "link": ""
+            },
+            {
+                "name": "اتنين غيرنا",
+                "time": "06:17 PM - 08:37 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2096453/"
             }
         ]
     },
@@ -1810,22 +1858,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1147_2.png",
         "programs": [
             {
+                "name": "بـ١٠٠ راجل",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2083079/"
+            },
+            {
                 "name": "درب الذهب",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "مسلسل (2026)",
                 "link": "https://elcinema.com/work/2097838/"
             },
             {
-                "name": "شباب امرأة",
-                "time": "03:00 PM - 04:00 PM",
+                "name": "قطع وريد",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2090927/"
-            },
-            {
-                "name": "المصيدة",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097334/"
+                "link": "https://elcinema.com/work/2088943/"
             }
         ]
     },
@@ -1834,28 +1882,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1334_2.png",
         "programs": [
             {
-                "name": "برنامج نبض الجهات",
-                "time": "02:00 PM - 02:30 PM",
+                "name": "سهرة من الأرشيف",
+                "time": "05:30 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "شوفلي حل ج6",
-                "time": "02:30 PM - 03:15 PM",
-                "type": "مسلسل (2009)",
-                "link": "https://elcinema.com/work/1925628/"
-            },
-            {
-                "name": "عودة المنيار",
-                "time": "03:15 PM - 04:05 PM",
-                "type": "مسلسل (2005)",
-                "link": "https://elcinema.com/work/2045788/"
-            },
-            {
-                "name": "الوشم",
-                "time": "04:05 PM - 04:50 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2084604/"
+                "name": "برنامج",
+                "time": "07:00 PM - 09:00 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -1864,22 +1900,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1227_2.png",
         "programs": [
             {
+                "name": "اليتيم",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097147/"
+            },
+            {
+                "name": "وجوه",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2073212/"
+            },
+            {
                 "name": "وعود سخية",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2023)",
                 "link": "https://elcinema.com/work/2077906/"
-            },
-            {
-                "name": "رمضان كريم ج2",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2076497/"
-            },
-            {
-                "name": "عيلة الملك",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2097145/"
             }
         ]
     },
@@ -1888,16 +1924,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1280_2.png",
         "programs": [
             {
-                "name": "برنامج مع فاروق جويدة",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج البريمو",
-                "time": "03:00 PM - 05:00 PM",
+                "name": "برنامج هلا بيك",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
+            },
+            {
+                "name": "بيت الشدة",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2022)",
+                "link": "https://elcinema.com/work/2073124/"
             }
         ]
     },
@@ -1906,22 +1948,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1217_2.png",
         "programs": [
             {
-                "name": "علشان خاطر عيونك",
-                "time": "11:00 AM - 03:00 PM",
-                "type": "مسرحية (1987)",
-                "link": "https://elcinema.com/work/1011015/"
-            },
-            {
-                "name": "حفل أم كلثوم",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
                 "name": "البيضة والحجر",
                 "time": "04:00 PM - 06:30 PM",
                 "type": "فيلم (1990)",
                 "link": "https://elcinema.com/work/1011702/"
+            },
+            {
+                "name": "أغاني من حفلات قديمة",
+                "time": "06:30 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "حفل أم كلثوم",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "آخر جنان",
+                "time": "08:00 PM - 10:00 PM",
+                "type": "فيلم (1965)",
+                "link": "https://elcinema.com/work/1001835/"
             }
         ]
     },
@@ -1930,20 +1978,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1298_2.png",
         "programs": [
             {
-                "name": "برنامج شو في ما في",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "Barbaros: Sword of the Mediterranean",
+                "time": "05:35 PM - 06:30 PM",
+                "type": "مسلسل (2021)",
+                "link": "https://elcinema.com/work/2072052/"
+            },
+            {
+                "name": "برنامج صحتين وهنا",
+                "time": "06:30 PM - 07:30 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "The Best Thing",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2100050/"
+                "name": "برنامج سلام الروح",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "",
+                "link": ""
             },
             {
-                "name": "برنامج صح صح",
-                "time": "04:00 PM - 05:35 PM",
+                "name": "فترة دينية",
+                "time": "08:00 PM - 09:30 PM",
                 "type": "",
                 "link": ""
             }
@@ -1954,16 +2008,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1211_2.png",
         "programs": [
             {
-                "name": "It",
-                "time": "01:00 PM - 03:15 PM",
-                "type": "فيلم (2017)",
-                "link": "https://elcinema.com/work/2044463/"
+                "name": "Blade: Trinity",
+                "time": "05:05 PM - 07:00 PM",
+                "type": "فيلم (2004)",
+                "link": "https://elcinema.com/work/2006356/"
             },
             {
-                "name": "Conan the Barbarian",
-                "time": "03:15 PM - 05:05 PM",
-                "type": "فيلم (2011)",
-                "link": "https://elcinema.com/work/2004325/"
+                "name": "Death Proof",
+                "time": "07:00 PM - 08:50 PM",
+                "type": "فيلم (2007)",
+                "link": "https://elcinema.com/work/2003641/"
             }
         ]
     },
@@ -1972,28 +2026,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1393_2.png",
         "programs": [
             {
-                "name": "From",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2022)",
-                "link": "https://elcinema.com/work/2074579/"
+                "name": "My Brilliant Friend S2",
+                "time": "05:25 PM - 06:30 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2063486/"
             },
             {
-                "name": "From",
-                "time": "03:00 PM - 03:55 PM",
-                "type": "مسلسل (2022)",
-                "link": "https://elcinema.com/work/2074579/"
+                "name": "My Brilliant Friend S2",
+                "time": "06:30 PM - 07:35 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2063486/"
             },
             {
-                "name": "The Death of Bunny Munro",
-                "time": "03:55 PM - 04:25 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2097457/"
-            },
-            {
-                "name": "Smilla's Sense of Snow",
-                "time": "04:25 PM - 05:25 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2095721/"
+                "name": "My Brilliant Friend S2",
+                "time": "07:35 PM - 08:30 PM",
+                "type": "مسلسل (2020)",
+                "link": "https://elcinema.com/work/2063486/"
             }
         ]
     },
@@ -2002,16 +2050,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1127_2.png",
         "programs": [
             {
-                "name": "برنامج   موسم",
-                "time": "01:30 PM - 03:00 PM",
-                "type": "",
-                "link": ""
+                "name": "يس عبدالملك",
+                "time": "06:00 PM - 06:50 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2081406/"
             },
             {
-                "name": "برنامج نادينا",
-                "time": "03:00 PM - 04:31 PM",
-                "type": "",
-                "link": ""
+                "name": "أحلى نصيب",
+                "time": "06:50 PM - 07:45 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2098097/"
+            },
+            {
+                "name": "كان ياما كان",
+                "time": "07:45 PM - 08:25 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2096531/"
+            },
+            {
+                "name": "البطل",
+                "time": "08:25 PM - 09:15 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2091738/"
             }
         ]
     },
@@ -2020,14 +2080,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1297_2.png",
         "programs": [
             {
-                "name": "حكيم باشا",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2025)",
-                "link": "https://elcinema.com/work/2088311/"
+                "name": "جنى تصعد المنصة",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2024)",
+                "link": "https://elcinema.com/work/2071929/"
+            },
+            {
+                "name": "برنامج طويق",
+                "time": "07:00 PM - 07:30 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج من قلب",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "",
+                "link": ""
             },
             {
                 "name": "برنامج دورينا غير",
-                "time": "03:00 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -2038,28 +2110,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1304_2.png",
         "programs": [
             {
-                "name": "برنامج اليد في اليد",
-                "time": "02:00 PM - 02:20 PM",
+                "name": "مسلسل",
+                "time": "05:45 PM - 06:30 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "نسيبتي العزيزة ج6",
-                "time": "02:20 PM - 03:00 PM",
-                "type": "مسلسل (2016)",
-                "link": "https://elcinema.com/work/2063156/"
-            },
-            {
-                "name": "Cranberry Sorbet",
-                "time": "03:00 PM - 03:45 PM",
-                "type": "مسلسل (2022)",
-                "link": "https://elcinema.com/work/2083228/"
-            },
-            {
-                "name": "My Home My Destiny",
-                "time": "03:45 PM - 04:30 PM",
-                "type": "مسلسل (2019)",
-                "link": "https://elcinema.com/work/2065349/"
+                "name": "برنامج البازار",
+                "time": "06:30 PM - 08:45 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -2068,34 +2128,34 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1241_2.png",
         "programs": [
             {
-                "name": "جوني جيتبوي",
-                "time": "02:00 PM - 02:30 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2099375/"
+                "name": "Pac-Man and the Ghostly Adventures",
+                "time": "06:00 PM - 06:30 PM",
+                "type": "مسلسل - رسوم متحركة (2013)",
+                "link": "https://elcinema.com/work/2098198/"
             },
             {
                 "name": "Tales of the Teenage Mutant Ninja Turtles",
-                "time": "02:30 PM - 03:00 PM",
+                "time": "06:30 PM - 07:00 PM",
                 "type": "مسلسل - رسوم متحركة (2024)",
                 "link": "https://elcinema.com/work/2101833/"
             },
             {
                 "name": "Die Wilden Kerle",
-                "time": "03:00 PM - 03:30 PM",
+                "time": "07:00 PM - 07:30 PM",
                 "type": "مسلسل (2012)",
                 "link": "https://elcinema.com/work/2063562/"
             },
             {
-                "name": "Bugsbot Ignition",
-                "time": "03:30 PM - 04:00 PM",
-                "type": "مسلسل - رسوم متحركة (2019)",
-                "link": "https://elcinema.com/work/2103814/"
+                "name": "Pirate Academy",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "مسلسل - رسوم متحركة (2024)",
+                "link": "https://elcinema.com/work/2090999/"
             },
             {
-                "name": "Iyanu",
-                "time": "04:00 PM - 04:30 PM",
-                "type": "مسلسل - رسوم متحركة (2025)",
-                "link": "https://elcinema.com/work/2097629/"
+                "name": "Bugsbot Ignition",
+                "time": "08:00 PM - 08:30 PM",
+                "type": "مسلسل - رسوم متحركة (2019)",
+                "link": "https://elcinema.com/work/2103814/"
             }
         ]
     },
@@ -2104,22 +2164,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1302_2.png",
         "programs": [
             {
+                "name": "أثينا",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2025)",
+                "link": "https://elcinema.com/work/2089873/"
+            },
+            {
                 "name": "برنامج",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "لوبي الغرام",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2026)",
                 "link": "https://elcinema.com/work/2096944/"
-            },
-            {
-                "name": "برنامج صباح الخير يا وطن",
-                "time": "04:00 PM - 05:30 PM",
-                "type": "",
-                "link": ""
             }
         ]
     },
@@ -2128,22 +2188,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1292_2.png",
         "programs": [
             {
-                "name": "بيت الرفاعي",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2082804/"
+                "name": "الكبير أوي ج7",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2077350/"
             },
             {
-                "name": "جودر - ألف ليلة وليلة",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2082494/"
+                "name": "شربات لوز",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2012)",
+                "link": "https://elcinema.com/work/1468174/"
             },
             {
-                "name": "جودر - ألف ليلة وليلة",
-                "time": "04:00 PM - 06:00 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2082494/"
+                "name": "القاهرة: كابول",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "مسلسل (2021)",
+                "link": "https://elcinema.com/work/2060552/"
             }
         ]
     },
@@ -2152,22 +2212,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1352_2.png",
         "programs": [
             {
-                "name": "برنامج",
-                "time": "02:00 PM - 03:00 PM",
-                "type": "",
-                "link": ""
+                "name": "الشارع السعودي",
+                "time": "05:50 PM - 07:00 PM",
+                "type": "برنامج (2021)",
+                "link": "https://elcinema.com/work/2085889/"
             },
             {
-                "name": "برنامج",
-                "time": "03:00 PM - 03:50 PM",
+                "name": "برنامج دورينا غير",
+                "time": "07:00 PM - 08:30 PM",
                 "type": "",
                 "link": ""
-            },
-            {
-                "name": "مجاريح",
-                "time": "03:50 PM - 04:30 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2075510/"
             }
         ]
     },
@@ -2176,14 +2230,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1101_2.png",
         "programs": [
             {
-                "name": "برنامج التاسعة",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج رقم 10",
+                "time": "05:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "برنامج من ماسبيرو",
-                "time": "03:00 PM - 05:00 PM",
+                "name": "برنامج العالم غدًا",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -2194,22 +2254,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1327_2.png",
         "programs": [
             {
+                "name": "Outlander S2",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2016)",
+                "link": "https://elcinema.com/work/2058283/"
+            },
+            {
+                "name": "The Miniature Wife",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2098682/"
+            },
+            {
                 "name": "Dog Park",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2026)",
                 "link": "https://elcinema.com/work/2104288/"
-            },
-            {
-                "name": "The Good Doctor S5",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (2021)",
-                "link": "https://elcinema.com/work/2071031/"
-            },
-            {
-                "name": "My Hero Academia S2",
-                "time": "04:00 PM - 04:30 PM",
-                "type": "مسلسل (2017)",
-                "link": "https://elcinema.com/work/2102394/"
             }
         ]
     },
@@ -2218,22 +2278,22 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1223_2.png",
         "programs": [
             {
+                "name": "البارون",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/2046112/"
+            },
+            {
+                "name": "البارون",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "مسلسل (2017)",
+                "link": "https://elcinema.com/work/2046112/"
+            },
+            {
                 "name": "أبو العروسة ج3",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "مسلسل (2022)",
                 "link": "https://elcinema.com/work/2072011/"
-            },
-            {
-                "name": "رحلة المليون",
-                "time": "03:00 PM - 04:00 PM",
-                "type": "مسلسل (1984)",
-                "link": "https://elcinema.com/work/1011231/"
-            },
-            {
-                "name": "إثبات نسب",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2098712/"
             }
         ]
     },
@@ -2243,7 +2303,19 @@
         "programs": [
             {
                 "name": "برنامج",
-                "time": "01:30 PM - 05:00 PM",
+                "time": "06:00 PM - 07:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -2255,21 +2327,27 @@
         "programs": [
             {
                 "name": "برنامج براد و صينية موسم 2",
-                "time": "01:30 PM - 02:30 PM",
+                "time": "05:25 PM - 06:20 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "علي كلاي",
-                "time": "02:30 PM - 03:30 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2096455/"
+                "name": "مال الدنيا",
+                "time": "06:20 PM - 07:00 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2078067/"
             },
             {
                 "name": "أنا حرة",
-                "time": "03:30 PM - 04:30 PM",
+                "time": "07:00 PM - 07:40 PM",
                 "type": "مسلسل (2025)",
                 "link": "https://elcinema.com/work/2096170/"
+            },
+            {
+                "name": "Vanshaj",
+                "time": "07:40 PM - 08:30 PM",
+                "type": "مسلسل (2023)",
+                "link": "https://elcinema.com/work/2085331/"
             }
         ]
     },
@@ -2278,16 +2356,16 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1355_2.png",
         "programs": [
             {
-                "name": "Deep Water",
-                "time": "01:00 PM - 03:00 PM",
-                "type": "فيلم (2022)",
-                "link": "https://elcinema.com/work/2061809/"
+                "name": "Robin Hood",
+                "time": "05:15 PM - 08:00 PM",
+                "type": "فيلم (2010)",
+                "link": "https://elcinema.com/work/1523210/"
             },
             {
-                "name": "Wrath of Man",
-                "time": "03:00 PM - 05:15 PM",
-                "type": "فيلم (2021)",
-                "link": "https://elcinema.com/work/2060145/"
+                "name": "Mission Impossible II",
+                "time": "08:00 PM - 10:15 PM",
+                "type": "فيلم (2000)",
+                "link": "https://elcinema.com/work/2003137/"
             }
         ]
     },
@@ -2297,39 +2375,39 @@
         "programs": [
             {
                 "name": "Californication S7",
-                "time": "01:50 PM - 02:10 PM",
+                "time": "05:35 PM - 06:30 PM",
                 "type": "مسلسل (2014)",
                 "link": "https://elcinema.com/work/2062871/"
             },
             {
-                "name": "DTF St. Louis",
-                "time": "02:10 PM - 03:00 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2098649/"
+                "name": "2 Broke Girls S2",
+                "time": "06:30 PM - 07:00 PM",
+                "type": "مسلسل (2012)",
+                "link": "https://elcinema.com/work/2062325/"
             },
             {
                 "name": "The Big Bang Theory S4",
-                "time": "03:00 PM - 03:25 PM",
+                "time": "07:00 PM - 07:25 PM",
                 "type": "مسلسل (2010)",
                 "link": "https://elcinema.com/work/2011716/"
             },
             {
                 "name": "The Big Bang Theory S4",
-                "time": "03:25 PM - 03:50 PM",
+                "time": "07:25 PM - 07:50 PM",
                 "type": "مسلسل (2010)",
                 "link": "https://elcinema.com/work/2011716/"
             },
             {
                 "name": "The Big Bang Theory S4",
-                "time": "03:50 PM - 04:15 PM",
+                "time": "07:50 PM - 08:15 PM",
                 "type": "مسلسل (2010)",
                 "link": "https://elcinema.com/work/2011716/"
             },
             {
-                "name": "Based on a True Story",
-                "time": "04:15 PM - 04:40 PM",
-                "type": "مسلسل (2023)",
-                "link": "https://elcinema.com/work/2083404/"
+                "name": "2 Broke Girls S2",
+                "time": "08:15 PM - 08:45 PM",
+                "type": "مسلسل (2012)",
+                "link": "https://elcinema.com/work/2062325/"
             }
         ]
     },
@@ -2338,28 +2416,28 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1283_2.png",
         "programs": [
             {
-                "name": "منوعات غنائية",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج الخليج كلمة و نغم",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "خالد بن الوليد ج1",
-                "time": "03:00 PM - 03:30 PM",
-                "type": "مسلسل (2006)",
-                "link": "https://elcinema.com/work/1529085/"
-            },
-            {
-                "name": "برنامج الأرض سفينتنا الفضائية",
-                "time": "03:30 PM - 04:00 PM",
+                "name": "برنامج لون حياتك",
+                "time": "07:00 PM - 07:30 PM",
                 "type": "",
                 "link": ""
             },
             {
-                "name": "درب الخطايا",
-                "time": "04:00 PM - 05:00 PM",
-                "type": "مسلسل (2001)",
-                "link": "https://elcinema.com/work/1467933/"
+                "name": "برنامج ابتسامات",
+                "time": "07:30 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج لقاء مع فنان",
+                "time": "08:00 PM - 09:00 PM",
+                "type": "",
+                "link": ""
             }
         ]
     },
@@ -2368,26 +2446,26 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1188_2.png",
         "programs": [
             {
-                "name": "حياة لا تشبهني",
-                "time": "02:00 PM - 02:35 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2076703/"
+                "name": "النويلاتي",
+                "time": "05:40 PM - 06:15 PM",
+                "type": "مسلسل (2026)",
+                "link": "https://elcinema.com/work/2097140/"
             },
             {
-                "name": "برنامج",
-                "time": "02:35 PM - 03:00 PM",
-                "type": "",
-                "link": ""
-            },
-            {
-                "name": "ملخص برنامج الخط المباشر",
-                "time": "03:00 PM - 04:00 PM",
+                "name": "فترة دينية",
+                "time": "06:15 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "07:00 PM - 08:00 PM",
+                "type": "",
+                "link": ""
+            },
+            {
+                "name": "برنامج",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -2399,19 +2477,19 @@
         "programs": [
             {
                 "name": "برنامج",
-                "time": "02:00 PM - 03:00 PM",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
@@ -2422,28 +2500,10 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1131_2.png",
         "programs": [
             {
-                "name": "Parineetii",
-                "time": "01:30 PM - 02:15 PM",
-                "type": "مسلسل (2022)",
-                "link": "https://elcinema.com/work/2091668/"
-            },
-            {
                 "name": "Wild Bees",
-                "time": "02:15 PM - 03:00 PM",
+                "time": "06:00 PM - 06:45 PM",
                 "type": "مسلسل (2019)",
                 "link": "https://elcinema.com/work/2085365/"
-            },
-            {
-                "name": "Mahnoor",
-                "time": "03:00 PM - 03:45 PM",
-                "type": "مسلسل (2026)",
-                "link": "https://elcinema.com/work/2100965/"
-            },
-            {
-                "name": "لعبة حب",
-                "time": "03:45 PM - 04:30 PM",
-                "type": "مسلسل (2024)",
-                "link": "https://elcinema.com/work/2084351/"
             }
         ]
     },
@@ -2452,20 +2512,20 @@
         "channel_logo": "https://media0110.elcinema.com/tvguide/1339_2.png",
         "programs": [
             {
-                "name": "برنامج ذاكرة الفن",
-                "time": "02:00 PM - 03:00 PM",
+                "name": "برنامج",
+                "time": "06:00 PM - 07:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "03:00 PM - 04:00 PM",
+                "time": "07:00 PM - 08:00 PM",
                 "type": "",
                 "link": ""
             },
             {
                 "name": "برنامج",
-                "time": "04:00 PM - 05:00 PM",
+                "time": "08:00 PM - 09:00 PM",
                 "type": "",
                 "link": ""
             }
